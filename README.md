@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,100:3997db&height=190&section=header&text=Santosh%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20AI%20%26%20Automation%20Builder%20%E2%80%A2%20Travel%20Creator&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,100:3997db&height=190&section=header&text=Santosh%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20AI%20and%20Automation%20Builder%20%E2%80%A2%20Travel%20Creator&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <div align="center">
   <a href="https://github.com/santoshkr23">
