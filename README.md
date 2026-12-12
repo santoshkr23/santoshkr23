@@ -10,7 +10,7 @@
 
 <img src="https://github-stats-gonoc.vercel.app/api?username=santoshkr23&show_icons=true&count_private=true&theme=dracula&title_color=3997db&hide_title=true&hide_border=true&card_width=300" align="right"/>
 
-> I'm Santosh Kumar, a data engineer from New Delhi working with Power BI, SQL, Python, Tableau, Azure Data Factory and Databricks.
+> I'm Santosh Kumar, a data engineer from New Delhi working with ADF, fabric,databricks,Power BI, SQL, Python, Tableau, Azure Data Factory and Databricks.
 > I also build AI and automation tools, like a Hinglish voice clone and a reel pipeline for my travel channel.
 
 - 🔭 Building **data pipelines** on Azure and Databricks
